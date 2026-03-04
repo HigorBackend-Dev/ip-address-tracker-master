@@ -1,34 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | IP Address Tracker</title>
-
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IP Address Tracker</title>
+    <link rel="icon" type="image/png" href="../images/favicon-32x32.png">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
-
-  IP Address Tracker
-
-  Search for any IP address or domain
-
-  IP Address
-  Location
-  Timezone
-    UTC <!-- add offset value dynamically using the API -->
-  ISP
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
+    <header>
+        <h1>IP Address Tracker</h1>
+        <form action="#" method="post" id="form">
+            <input type="text" id="ip-input" placeholder="Search for any IP address or domain">
+            <button type="submit" id="submit" aria-label="Search">
+                <img src="../images/icon-arrow.svg" alt="">
+            </button>
+        </form>
+    </header>
+    <main>
+        <div id="results">
+            <div class="info-block">
+                <h4>IP ADDRESS</h4>
+                <p id="IPAddress">—</p>
+            </div>
+            <div class="info-block">
+                <h4>LOCATION</h4>
+                <p id="Location">—</p>
+            </div>
+            <div class="info-block">
+                <h4>TIMEZONE</h4>
+                <p id="Timezone">—</p>
+            </div>
+            <div class="info-block">
+                <h4>ISP</h4>
+                <p id="ISP">—</p>
+            </div>
+        </div>
+        <div id="map"></div>
+    </main>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="index.js"></script>
 </body>
+
 </html>
