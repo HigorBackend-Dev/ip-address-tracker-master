@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Rubik', sans-serif;
+  font-weight: 400, 500, 700;
+}
+
+header {
+  position: relative;
+  height: 280px;
+  background-image: url("../images/pattern-bg-desktop.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* centraliza horizontalmente */
+  padding-top: 40px;
+  gap: 25px;
+}
+
+header #header-bg {
+  background: linear-gradient(90deg, #000000 0%, #1A1A1A 100%);
+  width: 100%;
+}
+
+header h1 {
+  color: white;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+header form {
+  display: flex;
+  width: 500px;
+}
+
+header input {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  border-radius: 10px 0 0 10px;
+}
+
+header button {
+  width: 60px;
+  border: none;
+  background: black;
+  border-radius: 0 10px 10px 0;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+header button:hover {
+  background: hsl(0, 0%, 17%);
+}
+
+header input:focus {
+  outline: none;
+  box-shadow: inset 0 0 0 2px hsl(0, 0%, 80%);
+}
+
+#results {
+  position: relative;
+  z-index: 1000;
+  margin: -70px auto 0 auto;
+  width: 80%;
+  gap: 20px;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  display: flex;
+  justify-content: space-between;
+}
+
+.info-block {
+  flex: 1;
+  padding: 0 35px;
+  position: relative;
+}
+
+.info-block h4 {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #999;
+  margin-bottom: 10px;
+}
+
+.info-block p {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.info-block:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 15%;
+  height: 70%;
+  width: 1px;
+  background-color: #e0e0e0;
+}
+
+#map {
+  height: calc(100vh - 280px);
+  width: 100%;
+}
