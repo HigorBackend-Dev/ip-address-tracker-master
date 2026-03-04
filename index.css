@@ -109,3 +109,92 @@ header input:focus {
   height: calc(100vh - 280px);
   width: 100%;
 }
+
+/* ─── Tablet (≤ 900px) ─────────────────────────────────────────── */
+@media (max-width: 900px) {
+  header form {
+    width: 90%;
+    max-width: 500px;
+  }
+
+  #results {
+    width: 90%;
+    gap: 16px;
+    padding: 30px 20px;
+  }
+
+  .info-block {
+    padding: 0 20px;
+  }
+
+  .info-block p {
+    font-size: 18px;
+  }
+}
+
+/* ─── Mobile (≤ 600px) ─────────────────────────────────────────── */
+@media (max-width: 600px) {
+  header {
+    height: auto;
+    min-height: 300px;
+    background-image: url("../images/pattern-bg-mobile.png");
+    padding: 28px 24px 100px;
+    gap: 16px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  header form {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  header input {
+    font-size: 15px;
+    padding: 14px 16px;
+  }
+
+  #results {
+    flex-direction: column;
+    width: calc(100% - 48px);
+    margin: -60px auto 0;
+    padding: 24px 20px;
+    gap: 16px;
+    text-align: center;
+  }
+
+  /* replace vertical pipe with horizontal rule between blocks */
+  .info-block:not(:last-child)::after {
+    top: auto;
+    bottom: -8px;
+    left: 20%;
+    right: 20%;
+    width: auto;
+    height: 1px;
+  }
+
+  .info-block {
+    padding: 0 0 16px;
+  }
+
+  .info-block:last-child {
+    padding-bottom: 0;
+  }
+
+  .info-block h4 {
+    font-size: 11px;
+    margin-bottom: 6px;
+  }
+
+  .info-block p {
+    font-size: 18px;
+    word-break: break-word;
+  }
+
+  #map {
+    height: 60vh;
+    min-height: 280px;
+  }
+}
